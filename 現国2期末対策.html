@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>高校1年 現代の国語｜期末テスト対策まとめ</title>
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --accent: #0f766e;
+      --surface: #f4f7fb;
+      --border: #d8e2ef;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --bg: #ffffff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 20px 60px;
+      background: #f1f5f9;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 40px 44px;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    .page-header {
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 12px;
+      margin-bottom: 28px;
+    }
+    .page-kicker {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 4px 0;
+    }
+    .page-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .corner-heading {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 5px;
+      margin: 0 0 24px 0;
+    }
+    .corner-heading.answers {
+      background: var(--accent);
+    }
+
+    .major-section {
+      margin-bottom: 36px;
+    }
+    .major-section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .major-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 8px;
+      margin: 0 0 18px 0;
+    }
+    .major-heading h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0;
+    }
+    .score-badge {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+      padding: 2px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .question-block {
+      margin-bottom: 18px;
+    }
+    .q-header {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0 0 4px 0;
+    }
+    .q-body {
+      margin: 0 0 6px 0;
+    }
+
+    .kanji-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 16px;
+      margin: 8px 0 0 0;
+      padding-left: 8px;
+    }
+    .kanji-note {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .choices-list {
+      list-style: none;
+      padding-left: 8px;
+      margin: 8px 0 0 0;
+    }
+    .choices-list li {
+      margin-bottom: 5px;
+    }
+
+    .qa-item {
+      padding: 14px 0 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .qa-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .qa-head {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .q-badge {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    .q-badge.rikai {
+      background: var(--accent);
+    }
+    .q-points {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .answer-box {
+      background: var(--surface);
+      border-left: 4px solid var(--primary);
+      padding: 10px 14px;
+      margin: 0 0 8px 0;
+      border-radius: 0 4px 4px 0;
+    }
+    .label-ans {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-right: 8px;
+    }
+
+    .rubric-box {
+      margin: 0 0 8px 0;
+      padding-left: 4px;
+    }
+    .label-rubric {
+      font-size: 13px;
+      font-weight: 700;
+      color: #b45309;
+      display: block;
+      margin-bottom: 3px;
+    }
+    .rubric-list {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+    .rubric-list li {
+      margin-bottom: 3px;
+    }
+
+    .explain-text {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .label-exp {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-right: 8px;
+    }
+
+    .corner-divider {
+      border: none;
+      border-top: 2px dashed var(--border);
+      margin: 44px 0;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 18px;
+      }
+      .kanji-list {
+        grid-template-columns: 1fr;
+      }
+      .major-heading {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 10.5pt;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+        box-shadow: none;
+      }
+      .corner-divider {
+        display: none;
+      }
+      .answers-corner {
+        break-before: page;
+        page-break-before: always;
+      }
+      .qa-item, .question-block {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <p class="page-kicker">高校1年 現代の国語｜期末テスト対策</p>
+      <h1 class="page-title">現代の国語 演習・解答解説まとめ</h1>
+    </header>
+
+    <!-- ================= 問題コーナー ================= -->
+    <section class="questions-corner">
+      <h2 class="corner-heading">問題コーナー</h2>
+
+      <!-- 大問1 問題 -->
+      <div class="major-section">
+        <div class="major-heading">
+          <h3>大問一　『誰かの靴を履いてみること』（ブレイディみかこ）</h3>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">脚問 1</p>
+          <p class="q-body">「こういうとき」とはどのようなときか。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">脚問 2</p>
+          <p class="q-body">「他人の靴を履いてみる」とはここではどのようなことか。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">理解 1</p>
+          <p class="q-body">「表情が少しこわばっている」（95・上9）理由を説明しなさい。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">理解 2</p>
+          <p class="q-body">「子育てには一つの村が必要」（96・下6）ということばには、子育てについての英国の人々のどのような考え方が表れているか、説明しなさい。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">理解 3</p>
+          <p class="q-body">「善意はエンパシーと繋がっている気がした」（100・上10）とはどのようなことか、「シンパシー」（同・上11）と比較しながら説明しなさい。</p>
+        </div>
+      </div>
+
+      <!-- 大問2 問題 -->
+      <div class="major-section">
+        <div class="major-heading">
+          <h3>大問二　『待ち伏せ』（ティム・オブライエン）</h3>
+          <span class="score-badge">50点満点</span>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問一（漢字・語句：各2点×4＝8点）</p>
+          <p class="q-body">次の（1）（2）の漢字の読みをひらがなで、（3）（4）のカタカナを漢字で書きなさい。</p>
+          <div class="kanji-list">
+            <div>（1）手<strong>榴</strong>弾（181・12）<span class="kanji-note"> ※本文のルビ通りでなくても可</span></div>
+            <div>（2）<strong>躊躇</strong>した（185・10）</div>
+            <div>（3）茂みの中に<strong>テンカイ</strong>していた（182・6）</div>
+            <div>（4）生きるか死ぬかの<strong>セトギワ</strong>（186・3）</div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問二（記述：8点）</p>
+          <p class="q-body">「私は困ってしまった。」（181・3）とあるが、なぜ「私」は困ってしまったのか。娘の年齢と「私」の葛藤に触れながら、60字程度で説明しなさい。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問三（記述：10点）</p>
+          <p class="q-body">184ページから185ページにかけて、「私は〜」で始まる短い文が連続して用いられている。この表現にはどのような効果があるか。「私」の行動・思考の特徴と、読み手に与える印象の2点に触れて説明しなさい。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問四（選択：6点）</p>
+          <p class="q-body">185ページで、手榴弾を投げてから若者が倒れるまでの場面に「まるでカメラのシャッターが〜」（5行目）、「小さな白い吹き出しのような煙」（14行目）、「ワイヤにひっぱられるみたいに」（15行目）といった比喩が使われている。この表現から読み取れる「私」の姿勢や心理状態として最も適切なものを、次から1つ選びなさい。</p>
+          <ul class="choices-list">
+            <li>ア　敵を倒した達成感から、戦場の光景を余裕をもって客観的に観察している状態。</li>
+            <li>イ　目の前の現実を受け止めきれず、どこか映画や漫画のワンシーンを見ているかのように自己と現実を切り離している状態。</li>
+            <li>ウ　カメラマンになったつもりで、娘にいつか話すための正確な記録を頭の中に残そうとしている状態。</li>
+            <li>エ　手榴弾の威力を冷静に分析し、軍人としての職務を忠実に果たそうとしている状態。</li>
+          </ul>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問五（記述：8点）</p>
+          <p class="q-body">「そんなのはどうでもいいことだった。」（186・12）とあるが、「そんなの」とは何を指し、なぜ「私」にとってどうでもいいことだったのか。説明しなさい。</p>
+        </div>
+
+        <div class="question-block">
+          <p class="q-header">問六（記述：10点）</p>
+          <p class="q-body">この小説は「現在」の枠の中に「過去」が語られる構造（額縁・入れ子構造）になっている。結末で、今もなお「私」の前に現れる若者が「ふっとほほえむ」（187・3）理由（意味）を1つ挙げたうえで、最後に「私」が過去の出来事を誰かに「語る」ことにはどのような意味があると考えられるか。説明しなさい。</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="corner-divider">
+
+    <!-- ================= 解答・解説コーナー ================= -->
+    <section class="answers-corner">
+      <h2 class="corner-heading answers">解答・解説・採点基準コーナー</h2>
+
+      <!-- 大問1 解答・解説 -->
+      <div class="major-section">
+        <div class="major-heading">
+          <h3>大問一　『誰かの靴を履いてみること』 解答・解説</h3>
+        </div>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">脚問 1</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            大雪や火災などの緊急事態が発生したにもかかわらず、緊縮財政などにより自治体（行政）が十分な支援や対応をできないとき。
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            指示語「こういうとき」は、直前の大雪の場面だけでなく、直後の「グレンフェル・タワーの火災」にも共通する状況を指す。「誰が」対応できないのか（<strong>自治体・行政が</strong>）という主語を補うことが減点を防ぐポイント。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">脚問 2</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            自分とは異なる立場や境遇にある相手の立場に身を置いて、相手が抱えている感情をそのまま自分のものとして感じようと努力すること。
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            比喩表現は本文の言葉と脚注（エンパシー）を使って具体的に言い換える。「他人の靴を履いてみる努力をさせる原動力＝善意」（p.100）という因果関係から、「善意をもって〜する」ではなく、異なる境遇への感情移入そのものを説明する。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge rikai">理解 1</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            暖房でアルコールと尿が混ざった独特の臭気がこもった部屋の中で、匂いに耐えられず外に出たことへの申し訳なさや緊張を感じながら、再び息を止めて我慢しつつ路上生活者たちの前を横切らなければならなかったから。
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            「匂いがこもっていた」という環境要因（外に出た直接の理由）だけでなく、再び部屋に戻って前を通る際の<strong>我慢・緊張・罪悪感（申し訳なさ）</strong>まで繋げることで、「表情がこわばった」理由になる。理由説明のため文末は「〜から。」で結ぶ。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge rikai">理解 2</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            子どもは親や学校の先生だけで育てるのではなく、周囲のさまざまな人々や地域社会全体で一緒に育てていくものだという考え方。
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            本文（p.96下段）にある「子どもは村全体が育てるものだ」「親や学校の先生だけじゃない」という言い換えを過不足なくまとめる。問われている形に合わせて文末を「〜という考え方（考え）。」で結ぶ。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge rikai">理解 3</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            同じ意見や似た境遇の人々に自然に共感する「シンパシー」には善意は必要ないのに対して、異なる立場の人々の感情を自分のものとして感じようと努力する「エンパシー」においては、その努力をするための原動力として善意が必要になるということ。
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            ①「〜とはどのようなことか」に対して文末を「<strong>〜ということ。</strong>」にする。②カタカナ語を本文・脚注の定義で噛み砕く。③「努力をするための原動力として善意が必要になる」という繋がりの核心を入れて対比させる。
+          </p>
+        </article>
+      </div>
+
+      <!-- 大問2 解答・解説・採点基準 -->
+      <div class="major-section">
+        <div class="major-heading">
+          <h3>大問二　『待ち伏せ』 解答・解説・採点基準</h3>
+        </div>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問一</span>
+            <span class="q-points">計8点（各2点）</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答</span>
+            （1）しゅりゅうだん（または てりゅうだん）　（2）ちゅうちょ　（3）展開　（4）瀬戸際
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            脚注や「重要漢字」に出ている語句は定期テストの定番です。特に「躊躇」「瀬戸際」は正確に書けるようにしておきましょう。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問二</span>
+            <span class="q-points">計8点</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            本当は人を殺したことがあるという事実を話してしまいたい思いがある一方で、九歳の娘にはあまりにも重大すぎるため、父親として嘘をつくべきか悩んだから。（73字）
+          </div>
+          <div class="rubric-box">
+            <span class="label-rubric">採点基準</span>
+            <ul class="rubric-list">
+              <li>「人を殺したことがある（事実）を話したい／伝えたい思いがある」といった内容が記述されていれば <strong>3点</strong></li>
+              <li>「九歳の娘には重大すぎる（配慮すべきだ）」といった内容が記述されていれば <strong>3点</strong></li>
+              <li>「本当のことを言うか嘘をつくか（『ない』と言うか）悩んだ」といった葛藤＋文末「〜から。」が合っていれば <strong>2点</strong></li>
+            </ul>
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            授業ノート1枚目のポイントです。「事実（ある）」「娘への配慮（9歳には重大すぎる）」「話してしまいたい気持ち」の板書内容をそのまま繋げると満点が取れます。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問三</span>
+            <span class="q-points">計10点</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            条件反射的・本能的な動作と、憎しみや倫理などを考慮しない理性的な思考が畳みかけるように描かれることで、戦場での極度の緊張や混乱状態、およびその臨場感を読み手に強く伝える効果がある。
+          </div>
+          <div class="rubric-box">
+            <span class="label-rubric">採点基準</span>
+            <ul class="rubric-list">
+              <li>「反射的・本能的な動作（動き）」と「理性的（倫理・敵意などを考えない思考）」の両面、または行動と考えの対比・反復に触れていれば <strong>4点</strong></li>
+              <li>「緊迫感（臨場感）」や「混乱状態（パニック）」が伝わるといった読み手への効果に触れていれば <strong>4点</strong></li>
+              <li>文末が「〜という効果がある。／〜効果。」と設問に対応していれば <strong>2点</strong></li>
+            </ul>
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            授業ノート3枚目の最重要ポイントです。「動作（赤）」「考え（青）」の整理と、赤字の「臨場感・混乱状態」を必ずセットで答えられるようにしましょう。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問四</span>
+            <span class="q-points">6点</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答</span>
+            <strong>イ</strong>
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            授業ノート4枚目の「カメラ」「吹き出し」「ワイヤ」→「客観的・映画的態度（「私」との乖離）」に対応します。余裕がある（ア）のではなく、極限状態で心が現実から切り離されてしまっている（乖離している）描写です。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問五</span>
+            <span class="q-points">計8点</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            「戦争では殺人は正当であり、どのみち死んでいた」というカイオワの理性的な説得を指し、目の前にある「若者の死」という単純で具体的な事実の前では、複雑で抽象的な理屈など何の意味も持たなかったから。
+          </div>
+          <div class="rubric-box">
+            <span class="label-rubric">採点基準</span>
+            <ul class="rubric-list">
+              <li>「そんなの」＝「カイオワの説得（正当な殺しだ・戦争だから仕方ないという理屈）」を指すことが記述されていれば <strong>4点</strong></li>
+              <li>「目の前の『若者の死』という具体的な事実の前では、抽象的な言葉・理屈は無意味だった（割り切れなかった）」といった理由＋文末「〜から。」が合っていれば <strong>4点</strong></li>
+            </ul>
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            授業ノート4枚目の「抽象的・複雑な言葉（カイオワの理性的説得）」と「単純・具体的な若者の死」の対比を押さえる問題です。
+          </p>
+        </article>
+
+        <article class="qa-item">
+          <div class="qa-head">
+            <span class="q-badge">問六</span>
+            <span class="q-points">計10点</span>
+          </div>
+          <div class="answer-box">
+            <span class="label-ans">解答例</span>
+            若者のほほえみは、殺したことを悩み続ける「私」への許しや安心（あるいはありえた未来への希望・嘲笑）を表しており、今もなお整理できていない過去の苦しみを他者に「語る」ことは、「私」の心を救い、苦しみから浄化（カタルシス）させる意味がある。
+          </div>
+          <div class="rubric-box">
+            <span class="label-rubric">採点基準</span>
+            <ul class="rubric-list">
+              <li>「ふっとほほえむ」の解釈（「許し・安心」「殺したことを悩む私への嘲笑」「ありえた他の未来（希望・絶望）」のいずれか1つ以上）に触れていれば <strong>4点</strong></li>
+              <li>「現在もなお過去の体験を整理しきれていないこと」に触れていれば <strong>2点</strong></li>
+              <li>他者に「語る」ことの意味として「救い」「浄化（カタルシス）」といった内容が記述されていれば <strong>4点</strong></li>
+            </ul>
+          </div>
+          <p class="explain-text">
+            <span class="label-exp">解説</span>
+            授業ノート5枚目のまとめ問題です。「なぜこの小説は『娘に語る（語りたい）』という枠組み（額縁構造）を持っているのか」という作品全体のテーマに直結するため、テストの最後の記述問題として非常に狙われやすいポイントです。
+          </p>
+        </article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
